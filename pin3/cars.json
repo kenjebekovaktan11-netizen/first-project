@@ -1,0 +1,42 @@
+[
+  {
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2018,
+    "engine": "2.5 AT",
+    "km": "68 000 км",
+    "price": "1 450 000 сом",
+    "location": "Бишкек",
+    "owner": "1 владелец",
+    "condition": "Без ДТП",
+    "image": "images/2.jpg",
+    "badge": "Проверено"
+  },
+  {
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2017,
+    "engine": "3.0 AT",
+    "km": "92 000 км",
+    "price": "3 900 000 сом",
+    "location": "Кант",
+    "owner": "Сервисная",
+    "condition": "Торг",
+    "image": "images/2023-bmw-x5.jpg",
+    "badge": "Новая цена"
+  },
+  {
+    "brand": "Tesla",
+    "model": "Tesla Model Y",
+    "year": 2020,
+    "engine": "3.0 AT",
+    "km": "64 000 км",
+    "price": "3 200 000 сом",
+    "location": "Бишкек",
+    "owner": "Быстрая зарядка",
+    "condition": "год гарантия",
+    "image": "images/2.avif",
+    "badge": "Новая цена"
+  }
+
+]
